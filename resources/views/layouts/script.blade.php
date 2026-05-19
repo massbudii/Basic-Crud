@@ -1,0 +1,49 @@
+ <script src="{{ asset('assets/libs/jquery/jquery.min.js') }}"></script>
+ <script src="{{ asset('assets/libs/bootstrap/js/bootstrap.bundle.min.js') }}"></script>
+ <script src="{{ asset('assets/libs/simplebar/simplebar.min.js') }}"></script>
+ <script src="{{ asset('assets/libs/node-waves/waves.min.js') }}"></script>
+ <script src="{{ asset('assets/libs/waypoints/lib/jquery.waypoints.min.js') }}"></script>
+ <script src="{{ asset('assets/libs/jquery.counterup/jquery.counterup.min.js') }}"></script>
+ <script src="{{ asset('assets/libs/feather-icons/feather.min.js') }}"></script>
+
+ <!-- Datatables js -->
+ <script src="{{ asset('assets/libs/datatables.net/js/jquery.dataTables.min.js') }}"></script>
+
+ <!-- dataTables.bootstrap5 -->
+ <script src="{{ asset('assets/libs/datatables.net-bs5/js/dataTables.bootstrap5.min.js') }}"></script>
+ <script src="{{ asset('assets/libs/datatables.net-buttons/js/dataTables.buttons.min.js') }}"></script>
+ <script src="{{ asset('assets/js/head.js') }}"></script>
+
+
+ <script src="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/js/select2.min.js"></script>
+
+
+ <script src="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/js/select2.min.js"></script>F
+
+ <!-- App js-->
+ <script src="{{ asset('assets/js/app.js') }}"></script>
+
+
+ <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+ 
+ @if (session('sukses'))
+     <script>
+         Swal.fire({
+             title: "Berhasil",
+             text: "{{ session('success') }}",
+             icon: "success"
+         });
+     </script>
+ @endif
+
+
+ @if (session('error'))
+     <script>
+         Swal.fire({
+             icon: "error",
+             title: "Gagal",
+             text: "{{ session('error') }}",
+
+         });
+     </script>
+ @endif
