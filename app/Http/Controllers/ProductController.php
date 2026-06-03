@@ -39,7 +39,7 @@ class ProductController extends Controller
             'deskripsi' => 'required|min:3',
             'price' => 'required|numeric',
             'stock' => 'required|numeric',
-        ],[
+        ], [
             'image.image' => 'File harus berupa gambar',
             'image.mimes' => 'File Format gambar harus berupa jpg, jpeg, png.',
             'image.max' => 'Ukuran gambar maksimal 2MB',
@@ -93,6 +93,12 @@ class ProductController extends Controller
             'deskripsi' => 'required|min:3',
             'price' => 'required|numeric',
             'stock' => 'required|numeric',
+        ], [
+            'image.image' => 'File harus berupa gambar',
+            'image.mimes' => 'File Format gambar harus berupa jpg, jpeg, png.',
+            'image.max' => 'Ukuran gambar maksimal 2MB',
+            'pdf.mimes' => 'File harus berupa pdf',
+            'pdf.max' => 'Ukuran file maksimal 2MB',
         ]);
 
         $produk = Product::findOrFail($id);
